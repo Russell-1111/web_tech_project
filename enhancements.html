@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website enhancement notes for Cacti-Succulent Kuching.">
+    <meta name="keywords" content="enhancements, website, cactus, succulent, Kuching">
+    <meta name="author" content="Cacti-Succulent Kuching">
+    <title>Enhancements | Cacti-Succulent Kuching</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <section class="site-branding">
+            <p class="site-tagline">Natural Plant Boutique in Kuching</p>
+            <h1>Cacti-Succulent Kuching</h1>
+            <p>Healthy cacti and succulents for homes, workspaces, and thoughtful gifts.</p>
+        </section>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="nav-dropdown">
+                <button type="button">Products</button>
+                <ul class="nav-submenu">
+                    <li><a href="product1.html">Product 1</a></li>
+                    <li><a href="product2.html">Product 2</a></li>
+                    <li><a href="product3.html">Product 3</a></li>
+                    <li><a href="product4.html">Product 4</a></li>
+                </ul>
+            </li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="enhancements.html" aria-current="page">Enhancements</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Enhancement page introduction -->
+        <section class="page-banner">
+            <h2>Website Enhancements</h2>
+            <p>This page documents the four implemented enhancements used in the Cacti-Succulent Kuching website.</p>
+        </section>
+
+        <section class="content-layout">
+            <article class="main-content">
+                <!-- Enhancement overview -->
+                <section>
+                    <h3>Enhancements Used</h3>
+                    <p>
+                        This page records four non-trivial HTML and CSS enhancements already implemented in
+                        this project to improve presentation, usability, and responsive behaviour.
+                    </p>
+                </section>
+
+                <!-- Enhancement summary list -->
+                <section>
+                    <h3>Enhancement List</h3>
+                    <ul>
+                        <li>Responsive Design</li>
+                        <li>CSS Image Gallery</li>
+                        <li>Google Maps Embed</li>
+                        <li>Advanced CSS Interaction</li>
+                    </ul>
+                </section>
+
+                <!-- Enhancement details -->
+                <section>
+                    <h3>Enhancement Details</h3>
+
+                    <article>
+                        <h4>1. Responsive Design</h4>
+                        <dl>
+                            <dt>What it does</dt>
+                            <dd>It adapts page layout, navigation, forms, figures, and tables across desktop, tablet, and mobile screen sizes.</dd>
+                            <dt>Where it is used</dt>
+                            <dd>It is used across the whole website because the shared stylesheet controls the layout for index.html, product pages, forms, enquiry, and enhancements.</dd>
+                            <dt>How it was implemented</dt>
+                            <dd>It was implemented in styles/style.css with CSS Grid, Flexbox, relative units, and media queries that adjust the content-layout, navigation flow, form spacing, and stacked mobile layout.</dd>
+                        </dl>
+                    </article>
+
+                    <article>
+                        <h4>2. CSS Image Gallery</h4>
+                        <dl>
+                            <dt>What it does</dt>
+                            <dd>It presents plant inspiration images in a structured gallery with captions so visitors can view styled display ideas clearly.</dd>
+                            <dt>Where it is used</dt>
+                            <dd>It is used on index.html in the Plant Inspiration Gallery section.</dd>
+                            <dt>How it was implemented</dt>
+                            <dd>It was implemented with figure and figcaption elements in index.html and styled in styles/style.css using the .gallery-grid and .gallery-item rules, responsive grid columns, and hover effects.</dd>
+                        </dl>
+                    </article>
+
+                    <article>
+                        <h4>3. Google Maps Embed</h4>
+                        <dl>
+                            <dt>What it does</dt>
+                            <dd>It displays a live map view to help visitors locate the Kuching shop area more easily.</dd>
+                            <dt>Where it is used</dt>
+                            <dd>It is used on enquiry.html in the Find Our Kuching Location section.</dd>
+                            <dt>How it was implemented</dt>
+                            <dd>It was implemented with an iframe inside a semantic map section, then styled with the .map-frame and .map-frame iframe rules in styles/style.css so the embedded map remains responsive.</dd>
+                        </dl>
+                    </article>
+
+                    <article>
+                        <h4>4. Advanced CSS Interaction</h4>
+                        <dl>
+                            <dt>What it does</dt>
+                            <dd>It adds visual feedback to links, buttons, cards, and gallery items so the interface feels more responsive and easier to follow.</dd>
+                            <dt>Where it is used</dt>
+                            <dd>It appears across all pages in navigation links and buttons, and it is especially visible on index.html and the product-related content blocks.</dd>
+                            <dt>How it was implemented</dt>
+                            <dd>It was implemented in styles/style.css with pseudo-classes, transitions, transforms, box shadows, and current-page navigation highlighting through aria-current-based link styling.</dd>
+                        </dl>
+                    </article>
+                </section>
+            </article>
+
+            <!-- Enhancement summary -->
+            <aside class="supporting-content">
+                <h3>Enhancement Snapshot</h3>
+                <ul>
+                    <li>Responsive layout across desktop, tablet, and mobile views.</li>
+                    <li>CSS-based image gallery on the home page.</li>
+                    <li>Embedded Google Map on the enquiry page.</li>
+                    <li>Advanced hover and focus interactions in the shared stylesheet.</li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cacti-Succulent Kuching. All rights reserved.</p>
+        <p>
+            Email:
+            <a href="mailto:hello@cactisucculentkuching.com">hello@cactisucculentkuching.com</a>
+        </p>
+    </footer>
+</body>
+</html>

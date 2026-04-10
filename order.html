@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Place an order with Cacti-Succulent Kuching.">
+    <meta name="keywords" content="order, cactus, succulent, Kuching">
+    <meta name="author" content="Cacti-Succulent Kuching">
+    <title>Order | Cacti-Succulent Kuching</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <section class="site-branding">
+            <p class="site-tagline">Natural Plant Boutique in Kuching</p>
+            <h1>Cacti-Succulent Kuching</h1>
+            <p>Healthy cacti and succulents for homes, workspaces, and thoughtful gifts.</p>
+        </section>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="nav-dropdown">
+                <button type="button">Products</button>
+                <ul class="nav-submenu">
+                    <li><a href="product1.html">Product 1</a></li>
+                    <li><a href="product2.html">Product 2</a></li>
+                    <li><a href="product3.html">Product 3</a></li>
+                    <li><a href="product4.html">Product 4</a></li>
+                </ul>
+            </li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+            <li><a href="order.html" aria-current="page">Order</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="enhancements.html">Enhancements</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Order page introduction -->
+        <section class="page-banner">
+            <h2>Order Your Plants</h2>
+            <p>Prepare your purchase details here for cacti, succulents, and matching decorative pots.</p>
+        </section>
+
+        <section class="content-layout">
+            <article class="main-content">
+                <!-- Order form structure -->
+                <section>
+                    <h3>Order Form</h3>
+                    <p>
+                        The order page is prepared for collecting product choices, quantities, delivery
+                        arrangements, and payment-related details in a clear step-by-step format.
+                    </p>
+                    <form action="#" method="post">
+                        <!-- Customer details -->
+                        <section>
+                            <fieldset>
+                                <legend>Customer Information</legend>
+                                <p>
+                                    <label for="order-name">Full Name</label>
+                                    <input
+                                        type="text"
+                                        id="order-name"
+                                        name="full_name"
+                                        required
+                                        maxlength="60"
+                                        placeholder="Enter your full name">
+                                </p>
+
+                                <p>
+                                    <label for="order-email">Email</label>
+                                    <input
+                                        type="email"
+                                        id="order-email"
+                                        name="email"
+                                        required
+                                        maxlength="100"
+                                        placeholder="Enter your email address">
+                                </p>
+
+                                <p>
+                                    <label for="order-phone">Phone Number</label>
+                                    <input
+                                        type="tel"
+                                        id="order-phone"
+                                        name="phone_number"
+                                        required
+                                        pattern="[0-9]{10,11}"
+                                        maxlength="11"
+                                        placeholder="Example: 0123456789">
+                                </p>
+                            </fieldset>
+                        </section>
+
+                        <!-- Product selection -->
+                        <section>
+                            <fieldset>
+                                <legend>Order Selection</legend>
+                                <p>
+                                    <label for="order-product">Product</label>
+                                    <select id="order-product" name="product" required>
+                                        <option value="">Select a product</option>
+                                        <option value="golden-barrel-cactus">Golden Barrel Cactus</option>
+                                        <option value="echeveria-elegans">Echeveria Elegans</option>
+                                        <option value="haworthia-zebra">Haworthia Zebra</option>
+                                        <option value="string-of-pearls">String of Pearls</option>
+                                    </select>
+                                </p>
+
+                                <p>
+                                    <label for="order-quantity">Quantity</label>
+                                    <input
+                                        type="number"
+                                        id="order-quantity"
+                                        name="quantity"
+                                        required
+                                        min="1"
+                                        max="20"
+                                        placeholder="Enter quantity">
+                                </p>
+                            </fieldset>
+                        </section>
+
+                        <!-- Delivery and payment details -->
+                        <section>
+                            <fieldset>
+                                <legend>Delivery and Payment</legend>
+                                <p>
+                                    <label for="order-date">Delivery Date</label>
+                                    <input
+                                        type="date"
+                                        id="order-date"
+                                        name="delivery_date"
+                                        min="2026-04-01">
+                                </p>
+
+                                <p>Delivery Method</p>
+                                <p>
+                                    <input type="radio" id="delivery-home" name="delivery_method" value="home-delivery" required>
+                                    <label for="delivery-home">Home Delivery</label>
+                                </p>
+                                <p>
+                                    <input type="radio" id="delivery-pickup" name="delivery_method" value="store-pickup">
+                                    <label for="delivery-pickup">Store Pickup</label>
+                                </p>
+
+                                <p>Payment Method</p>
+                                <p>
+                                    <input type="radio" id="payment-cash" name="payment_method" value="cash" required>
+                                    <label for="payment-cash">Cash</label>
+                                </p>
+                                <p>
+                                    <input type="radio" id="payment-transfer" name="payment_method" value="bank-transfer">
+                                    <label for="payment-transfer">Bank Transfer</label>
+                                </p>
+                                <p>
+                                    <input type="radio" id="payment-online" name="payment_method" value="online-payment">
+                                    <label for="payment-online">Online Payment</label>
+                                </p>
+
+                                <p>
+                                    <label for="order-address">Address</label>
+                                    <textarea
+                                        id="order-address"
+                                        name="address"
+                                        required
+                                        maxlength="250"
+                                        placeholder="Enter your delivery or contact address"></textarea>
+                                </p>
+
+                                <p>
+                                    <input type="checkbox" id="order-confirmation" name="order_confirmation" value="confirmed" required>
+                                    <label for="order-confirmation">I confirm that my order details are correct.</label>
+                                </p>
+                            </fieldset>
+                        </section>
+
+                        <!-- Form actions -->
+                        <p class="form-actions">
+                            <input type="submit" value="Submit Order">
+                            <input type="reset" value="Reset Form">
+                        </p>
+                    </form>
+                </section>
+
+                <!-- Delivery and payment details -->
+                <section>
+                    <h3>Delivery and Payment Methods</h3>
+                    <p>
+                        Orders can be arranged for local delivery within Kuching or prepared for customer pickup,
+                        depending on plant size and item availability.
+                    </p>
+                    <ul>
+                        <li>Local delivery is suitable for potted plants, gift sets, and decorative arrangements.</li>
+                        <li>Store pickup is helpful for customers who want to inspect items before collection.</li>
+                        <li>Payments may later be organised through cash, bank transfer, or online payment confirmation.</li>
+                    </ul>
+                </section>
+            </article>
+
+            <!-- Order notes -->
+            <aside class="supporting-content">
+                <h3>Order Notes</h3>
+                <ul>
+                    <li>Orders can be organised by plant type, quantity, and pot selection.</li>
+                    <li>Pickup and delivery options will be grouped clearly in the final form.</li>
+                    <li>Special gift requests and packaging notes can be added later.</li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cacti-Succulent Kuching. All rights reserved.</p>
+        <p>
+            Email:
+            <a href="mailto:hello@cactisucculentkuching.com">hello@cactisucculentkuching.com</a>
+        </p>
+    </footer>
+</body>
+</html>

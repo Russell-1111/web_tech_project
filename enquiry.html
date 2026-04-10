@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Send an enquiry to Cacti-Succulent Kuching.">
+    <meta name="keywords" content="enquiry, cactus, succulent, Kuching">
+    <meta name="author" content="Cacti-Succulent Kuching">
+    <title>Enquiry | Cacti-Succulent Kuching</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <section class="site-branding">
+            <p class="site-tagline">Natural Plant Boutique in Kuching</p>
+            <h1>Cacti-Succulent Kuching</h1>
+            <p>Healthy cacti and succulents for homes, workspaces, and thoughtful gifts.</p>
+        </section>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="nav-dropdown">
+                <button type="button">Products</button>
+                <ul class="nav-submenu">
+                    <li><a href="product1.html">Product 1</a></li>
+                    <li><a href="product2.html">Product 2</a></li>
+                    <li><a href="product3.html">Product 3</a></li>
+                    <li><a href="product4.html">Product 4</a></li>
+                </ul>
+            </li>
+            <li><a href="enquiry.html" aria-current="page">Enquiry</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="enhancements.html">Enhancements</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Enquiry page introduction -->
+        <section class="page-banner">
+            <h2>Plant Enquiries</h2>
+            <p>Use this page to ask about products, care advice, availability, and delivery details.</p>
+        </section>
+
+        <section class="content-layout">
+            <article class="main-content">
+                <!-- Contact information -->
+                <section>
+                    <h3>Contact Information</h3>
+                    <p>
+                        Customers can reach Cacti-Succulent Kuching for help with product selection, stock
+                        availability, plant care recommendations, and gift ideas for cactus and succulent lovers.
+                    </p>
+                    <ul>
+                        <li>Email enquiries can be sent to hello@cactisucculentkuching.com.</li>
+                        <li>Phone support can be used for urgent delivery or pickup questions.</li>
+                        <li>Social media messages may be used for quick product availability checks.</li>
+                    </ul>
+                </section>
+
+                <!-- Embedded business map -->
+                <section class="map-section">
+                    <h3>Find Our Kuching Location</h3>
+                    <p>
+                        Visitors who prefer to browse in person can use the map below to locate our plant shop
+                        area in Kuching and plan a convenient visit before pickup or consultation.
+                    </p>
+                    <div class="map-frame">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Kuching%2C%20Sarawak&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                            title="Google Map showing Kuching, Sarawak"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </section>
+
+                <!-- Enquiry form structure -->
+                <section>
+                    <h3>Enquiry Form</h3>
+                    <p>
+                        This form area is organised for customer questions about plant selection, product
+                        availability, beginner care guidance, and delivery support.
+                    </p>
+                    <form action="#" method="post">
+                        <!-- Customer contact details -->
+                        <section>
+                            <fieldset>
+                                <legend>Customer Details</legend>
+                                <p>
+                                    <label for="enquiry-name">Full Name</label>
+                                    <input
+                                        type="text"
+                                        id="enquiry-name"
+                                        name="full_name"
+                                        required
+                                        maxlength="60"
+                                        placeholder="Enter your full name">
+                                </p>
+
+                                <p>
+                                    <label for="enquiry-email">Email</label>
+                                    <input
+                                        type="email"
+                                        id="enquiry-email"
+                                        name="email"
+                                        required
+                                        maxlength="100"
+                                        placeholder="Enter your email address">
+                                </p>
+
+                                <p>
+                                    <label for="enquiry-phone">Phone Number</label>
+                                    <input
+                                        type="tel"
+                                        id="enquiry-phone"
+                                        name="phone_number"
+                                        required
+                                        pattern="[0-9]{10,11}"
+                                        maxlength="11"
+                                        placeholder="Example: 0123456789">
+                                </p>
+                            </fieldset>
+                        </section>
+
+                        <!-- Enquiry subject -->
+                        <section>
+                            <fieldset>
+                                <legend>Enquiry Topic</legend>
+                                <p>
+                                    <label for="enquiry-subject">Subject</label>
+                                    <select id="enquiry-subject" name="subject" required>
+                                        <option value="">Select an enquiry subject</option>
+                                        <option value="product-availability">Product Availability</option>
+                                        <option value="plant-care">Plant Care Advice</option>
+                                        <option value="delivery">Delivery Information</option>
+                                        <option value="gift-orders">Gift Orders</option>
+                                        <option value="general">General Question</option>
+                                    </select>
+                                </p>
+                            </fieldset>
+                        </section>
+
+                        <!-- Enquiry message -->
+                        <section>
+                            <fieldset>
+                                <legend>Message Details</legend>
+                                <p>
+                                    <label for="enquiry-message">Message</label>
+                                    <textarea
+                                        id="enquiry-message"
+                                        name="message"
+                                        required
+                                        maxlength="500"
+                                        placeholder="Write your question about our cactus and succulent products"></textarea>
+                                </p>
+                            </fieldset>
+                        </section>
+
+                        <!-- Form actions -->
+                        <p class="form-actions">
+                            <input type="submit" value="Submit Enquiry">
+                            <input type="reset" value="Reset Form">
+                        </p>
+                    </form>
+                </section>
+            </article>
+
+            <!-- Business hours and location -->
+            <aside class="supporting-content">
+                <section>
+                    <h3>Business Hours</h3>
+                    <ul>
+                        <li>Monday to Friday: 9:00 AM to 6:00 PM</li>
+                        <li>Saturday: 10:00 AM to 5:00 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3>Location Information</h3>
+                    <p>
+                        The shop is located in Kuching and serves customers looking for indoor cacti, succulent
+                        gifts, and small decorative plant arrangements for homes and offices.
+                    </p>
+                </section>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cacti-Succulent Kuching. All rights reserved.</p>
+        <p>
+            Email:
+            <a href="mailto:hello@cactisucculentkuching.com">hello@cactisucculentkuching.com</a>
+        </p>
+    </footer>
+</body>
+</html>
